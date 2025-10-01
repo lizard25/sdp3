@@ -1,0 +1,28 @@
+Plan (4)             4
+Presentation (4)     4
+Website (1)          1
+------------------------------
+Total (9)            9
+
+
+==== Comments ====
+
+Plan:
+
+ok
+
+
+Presentation:
+
+ok
+
+Website:
+
+Add image as the second word in the title:
+
+Cardiac Image Reconstruction From Low-dosage SPECT Scans via Deep Learning
+
+
+
+all files are posted
+
